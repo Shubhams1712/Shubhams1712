@@ -4,50 +4,193 @@
     width="100%"
   />
 </p>
+<h1 align="center">Building ideas into practical software.</h1>
 
-# 💫 About Me:
-I am a BSc IT student passionate about <strong>Python programming and Web Development</strong>. I enjoy building practical applications, exploring new technologies, and improving my development skills through projects and continuous learning.<br><br>My main focus is on <strong>Python, JavaScript</strong>, and modern web technologies, and I am interested in creating useful tools, automation systems, and web-based applications.<br><br>I regularly work with technologies such as <strong>HTML, CSS, JavaScript, Python, MySQL, Git, and GitHub</strong>. I also enjoy learning about data analysis and software development practices.<br><br>Currently, I am focused on improving my problem-solving skills, software development knowledge, and building professional projects for my portfolio.
-
-# 🌐 Socials:
-<p align="left">
-<a href="https://instagram.com/@_shubhamsingh18_">
-<img src="https://skillicons.dev/icons?i=instagram">
-</a>
-<a href="https://www.linkedin.com/in/shubham-singh-b2ab732a1">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+<p align="center">
+  <strong>BSc IT Student • Python Developer • Web Developer • AI & Automation Enthusiast</strong>
 </p>
 
-# 💻 Tech Stack:
-## Languages:
-<img src="https://skillicons.dev/icons?i=js,html,css,py,cpp"></img>
+<p align="center">
+  <a href="https://github.com/Shubhams1712">
+    <img src="https://img.shields.io/github/followers/Shubhams1712?label=Followers&style=for-the-badge&logo=github">
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Shubhams1712&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
+</p>
 
-## ☁️ Cloud-Based/Hosting:
+---
 
-<img src="https://skillicons.dev/icons?i=netlify,vercel,mysql"></img>
+## 👨‍💻 About Me
 
-## 📂 Data:
+I'm a **BSc IT student** who enjoys turning ideas into useful software.
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+My main interests are **Python development, web development, AI-powered applications, automation, and data analysis**. I learn best by building — experimenting with ideas, solving problems, breaking things, and figuring out how to make them better.
 
-## ⚙️ Tools:
+### 🚀 What I Work With
 
-<img src="https://skillicons.dev/icons?i=git,github"></img>
+* 🐍 **Python** — applications, automation & data analysis
+* 🌐 **Web Development** — HTML, CSS & JavaScript
+* 🗄️ **Databases** — MySQL
+* 📊 **Data** — NumPy, Pandas & Matplotlib
+* 🤖 **AI & Automation** — AI APIs, workflows & intelligent tools
+* 🔧 **Development Tools** — Git & GitHub
+* ☁️ **Deployment** — Vercel & Netlify
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shubhams1712&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shubhams1712&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhams1712&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+> **My approach:** Learn → Build → Break → Debug → Improve → Repeat.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhams1712&theme=tokyo-night"/>
+---
 
+## 🧠 Currently Learning
+
+```text
+Python Advanced Concepts
+        ↓
+Backend Development
+        ↓
+APIs & Database Systems
+        ↓
+AI-powered Applications
+        ↓
+Full-Stack Development
+```
+
+I'm continuously improving my understanding of **software architecture, APIs, backend development, problem solving, and AI integration**.
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,cpp" />
+</p>
+
+### 🌐 Web & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs" />
+</p>
+
+### 📊 Data & Analytics
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
+</p>
+
+### 🗄️ Database & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,vercel,netlify" />
+</p>
+
+### ⚙️ Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 🚀 What I'm Building
+
+I like working on projects that solve **real problems**, rather than building projects just to learn a technology.
+
+### 🔨 Current Focus
+
+| Area          | Focus                                      |
+| ------------- | ------------------------------------------ |
+| 🐍 Python     | Applications, automation & problem solving |
+| 🌐 Web        | Interactive & responsive web applications  |
+| 🤖 AI         | AI-powered tools and intelligent workflows |
+| 📊 Data       | Analytics & visualization                  |
+| ⚙️ Automation | Reducing repetitive manual work            |
+| 🧩 Backend    | APIs, databases & application logic        |
+
+---
+
+## 📌 Featured Projects
+
+> A selection of projects that represent what I'm learning and building.
+
+### 📊 Employee Performance Analytics
+
+**Python • Pandas • NumPy • Matplotlib**
+
+Analyzed employee performance data and transformed raw datasets into meaningful insights and visualizations.
+
+---
+
+### 🛒 Sales Analytics Dashboard
+
+**Python • Pandas • NumPy • Matplotlib**
+
+Built a data analysis project to explore sales trends, performance metrics, and business insights.
+
+---
+
+### 🌐 Web Development Projects
+
+**HTML • CSS • JavaScript**
+
+Building responsive websites and web applications while continuously improving frontend and backend development skills.
+
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats-eight-theta.vercel.app/api?username=Shubhams1712&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E5E7EB&icon_color=22D3EE"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Shubhams1712&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=E5E7EB"
+    height="180"
+  />
+</p>
+
+---
+
+## 📊 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhams1712&theme=tokyo-night&hide_border=true" width="95%"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/Shubhams1712">
+  <img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shubham-singh-b2ab732a1">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+
+<a href="https://instagram.com/_shubhamsingh18_">
+  <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
+</a>
+
+</p>
+
+<p align="center">
+  <strong>💡 Open to learning, building, collaborating and creating.</strong>
+</p>
+
+---
 <p align="center">
   <img 
     src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&text=Thank%20You&fontAlign=50&fontColor=ffffff&animation=fadeIn&descAlign=59&fontSize=30&fontAlignY=75&section=footer"
     width="100%"
   />
 </p>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
