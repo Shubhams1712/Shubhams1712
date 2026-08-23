@@ -169,15 +169,15 @@ Building responsive websites and web applications while continuously improving f
 
 <p align="center">
 
-<a href="https://github.com/Shubhams1712">
+<a href="https://github.com/Shubhams1712" target="_blank">
   <img src="https://skillicons.dev/icons?i=github" width="45"/>
 </a>
 
-<a href="https://www.linkedin.com/in/shubham-singh-b2ab732a1">
+<a href="https://www.linkedin.com/in/shubham-singh-b2ab732a1" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
 </a>
 
-<a href="https://instagram.com/_shubhamsingh18_">
+<a href="https://instagram.com/_shubhamsingh18_" target="_blank">
   <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
 </a>
 
