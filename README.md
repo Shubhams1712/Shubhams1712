@@ -185,8 +185,18 @@ Building responsive websites and web applications while continuously improving f
 <a href="https://instagram.com/_shubhamsingh18_" target="_blank">
   <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
 </a>
-
 </p>
+
+<div align="center">
+  
+## Explore My Portfolio
+<br/>
+<a href="https://shubham-singh-builds.vercel.app/">
+  <img src="https://img.shields.io/badge/VIEW%20MY%20PORTFOLIO-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="View My Portfolio"/>
+</a>
+</div>
+<br>
+
 
 <p align="center">
   <strong>💡 Open to learning, building, collaborating and creating.</strong>
