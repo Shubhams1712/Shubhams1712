@@ -160,7 +160,12 @@ Building responsive websites and web applications while continuously improving f
 ## 📊 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhams1712&theme=tokyo-night&hide_border=true" width="95%"/>
+  <img
+    src="https://github.pumbas.net/api/contributions/Shubhams1712?days=365&colour=58A6FF&bgColour=0D1117&dotColour=8B949E"
+    alt="Shubham's GitHub Contribution Activity"
+    width="95%"
+    height="260"
+  />
 </p>
 
 ---
@@ -173,7 +178,7 @@ Building responsive websites and web applications while continuously improving f
   <img src="https://skillicons.dev/icons?i=github" width="45"/>
 </a>
 
-<a href="https://www.linkedin.com/in/shubham-singh-b2ab732a1" target="_blank">
+<a href="https://www.linkedin.com/in/shubhams1712" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
 </a>
 
